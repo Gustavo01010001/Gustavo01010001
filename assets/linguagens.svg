@@ -24,27 +24,27 @@
   <clipPath id="arredonda"><rect x="24" y="54" width="412" height="10" rx="5"/></clipPath>
   <rect x="1" y="1" width="458" height="194" rx="12" fill="url(#fundo)" stroke="url(#roxo)" stroke-width="2"/>
   <text x="24" y="36" class="titulo">Linguagens mais usadas</text>
-  <g clip-path="url(#arredonda)"><rect x="24.0" y="54" width="281.6" height="10" fill="#f1e05a"/><rect x="305.6" y="54" width="60.1" height="10" fill="#663399"/><rect x="365.7" y="54" width="42.9" height="10" fill="#a91e50"/><rect x="408.7" y="54" width="14.3" height="10" fill="#e34c26"/><rect x="422.9" y="54" width="7.7" height="10" fill="#7355dd"/><rect x="430.7" y="54" width="2.5" height="10" fill="#89e051"/><rect x="433.1" y="54" width="2.0" height="10" fill="#555555"/><rect x="435.1" y="54" width="2.0" height="10" fill="#012456"/></g>
+  <g clip-path="url(#arredonda)"><rect x="24.0" y="54" width="276.9" height="10" fill="#f1e05a"/><rect x="300.9" y="54" width="60.4" height="10" fill="#663399"/><rect x="361.3" y="54" width="47.2" height="10" fill="#a91e50"/><rect x="408.5" y="54" width="14.8" height="10" fill="#e34c26"/><rect x="423.3" y="54" width="7.5" height="10" fill="#7355dd"/><rect x="430.8" y="54" width="2.4" height="10" fill="#89e051"/><rect x="433.2" y="54" width="2.0" height="10" fill="#555555"/><rect x="435.2" y="54" width="2.0" height="10" fill="#012456"/></g>
   
   <g class="linha" style="animation-delay:0.15s">
     <circle cx="30" cy="92" r="5" fill="#f1e05a"/>
-    <text x="42" y="97" class="label">JavaScript <tspan class="peq">68,4%</tspan></text>
+    <text x="42" y="97" class="label">JavaScript <tspan class="peq">67,2%</tspan></text>
   </g>
   <g class="linha" style="animation-delay:0.25s">
     <circle cx="250" cy="92" r="5" fill="#663399"/>
-    <text x="262" y="97" class="label">CSS <tspan class="peq">14,6%</tspan></text>
+    <text x="262" y="97" class="label">CSS <tspan class="peq">14,7%</tspan></text>
   </g>
   <g class="linha" style="animation-delay:0.35s">
     <circle cx="30" cy="118" r="5" fill="#a91e50"/>
-    <text x="42" y="123" class="label">EJS <tspan class="peq">10,4%</tspan></text>
+    <text x="42" y="123" class="label">EJS <tspan class="peq">11,5%</tspan></text>
   </g>
   <g class="linha" style="animation-delay:0.45000000000000007s">
     <circle cx="250" cy="118" r="5" fill="#e34c26"/>
-    <text x="262" y="123" class="label">HTML <tspan class="peq">3,5%</tspan></text>
+    <text x="262" y="123" class="label">HTML <tspan class="peq">3,6%</tspan></text>
   </g>
   <g class="linha" style="animation-delay:0.55s">
     <circle cx="30" cy="144" r="5" fill="#7355dd"/>
-    <text x="42" y="149" class="label">C# <tspan class="peq">1,9%</tspan></text>
+    <text x="42" y="149" class="label">C# <tspan class="peq">1,8%</tspan></text>
   </g>
   <g class="linha" style="animation-delay:0.65s">
     <circle cx="250" cy="144" r="5" fill="#89e051"/>
